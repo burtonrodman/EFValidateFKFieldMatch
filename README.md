@@ -1,6 +1,8 @@
 # Steps to Demonstrate Feature Request
 
 ```
+starting in solution directory...
+
 dotnet build
 dotnet tool restore
 
